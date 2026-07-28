@@ -24,7 +24,7 @@ export const arcana: Arcanum[] = [
     id: 1,
     number: '1',
     symbol: '☿',
-    image: '../dist/assets/img/01.png',
+    image: '../assets/img/01.png',
     pt: {
       name: 'O MAGO',
       keywords: 'Intercâmbio e Comunicabilidade',
@@ -181,7 +181,7 @@ export const arcana: Arcanum[] = [
     id: 2,
     number: '2',
     symbol: '☾',
-    image: '../dist/assets/img/02.png',
+    image: '../assets/img/02.png',
     pt: {
       name: 'A SACERDOTISA',
       keywords: 'Compreensão e Serenidade',
@@ -323,7 +323,7 @@ export const arcana: Arcanum[] = [
     id: 3,
     number: '3',
     symbol: '♀',
-    image: '../dist/assets/img/03.png',
+    image: '../assets/img/03.png',
     pt: {
       name: 'A IMPERATRIZ',
       keywords: 'Beleza e Criação',
@@ -492,7 +492,7 @@ export const arcana: Arcanum[] = [
     id: 4,
     number: '4',
     symbol: '♃',
-    image: '../dist/assets/img/04.png',
+    image: '../assets/img/04.png',
     pt: {
       name: 'O IMPERADOR',
       keywords: 'Segurança e Estabilidade',
@@ -639,7 +639,7 @@ export const arcana: Arcanum[] = [
     id: 5,
     number: '5',
     symbol: '♉',
-    image: '../dist/assets/img/05.png',
+    image: '../assets/img/05.png',
     pt: {
       name: 'O PAPA',
       keywords: 'Moral e Cultura',
@@ -786,7 +786,7 @@ export const arcana: Arcanum[] = [
     id: 6,
     number: '6',
     symbol: '♊',
-    image: '../dist/assets/img/06.png',
+    image: '../assets/img/06.png',
     pt: {
       name: 'OS ENAMORADOS',
       keywords: 'Escolha e Livre-Arbítrio',
@@ -931,7 +931,7 @@ export const arcana: Arcanum[] = [
     id: 7,
     number: '7',
     symbol: '☄',
-    image: '../dist/assets/img/07.png',
+    image: '../assets/img/07.png',
     pt: {
       name: 'O CARRO',
       keywords: 'Superação, Direcionamento e Conquista',
@@ -1116,7 +1116,7 @@ export const arcana: Arcanum[] = [
     id: 8,
     number: '8',
     symbol: '⚖',
-    image: '../dist/assets/img/08.png',
+    image: '../assets/img/08.png',
     pt: {
       name: 'A JUSTIÇA',
       keywords: 'Retidão e Equilíbrio',
@@ -1265,7 +1265,7 @@ export const arcana: Arcanum[] = [
     id: 9,
     number: '9',
     symbol: '♍',
-    image: '../dist/assets/img/09.png',
+    image: '../assets/img/09.png',
     pt: {
       name: 'O EREMITA',
       keywords: 'Sabedoria Aplicada, Parcimônia e Auto-Respeito',
@@ -1403,7 +1403,7 @@ export const arcana: Arcanum[] = [
     id: 10,
     number: '10',
     symbol: '⊕',
-    image: '../dist/assets/img/10.png',
+    image: '../assets/img/10.png',
     pt: {
       name: 'A RODA DA FORTUNA',
       keywords: 'Renovação e Ciclo',
@@ -1538,7 +1538,7 @@ export const arcana: Arcanum[] = [
     id: 11,
     number: '11',
     symbol: '♌',
-    image: '../dist/assets/img/11.png',
+    image: '../assets/img/11.png',
     pt: {
       name: 'A FORÇA',
       keywords: 'Auto-Controle e Vontade Dirigida',
@@ -1675,7 +1675,7 @@ export const arcana: Arcanum[] = [
     id: 12,
     number: '12',
     symbol: '♆',
-    image: '../dist/assets/img/12.png',
+    image: '../assets/img/12.png',
     pt: {
       name: 'O PENDURADO',
       keywords: 'Sacrifício e Abnegação',
@@ -1812,7 +1812,7 @@ export const arcana: Arcanum[] = [
     id: 13,
     number: '13',
     symbol: '♏',
-    image: '../dist/assets/img/13.png',
+    image: '../assets/img/13.png',
     pt: {
       name: 'A MORTE',
       keywords: 'Renascimento Pessoal e Desapego Material',
@@ -1949,7 +1949,7 @@ export const arcana: Arcanum[] = [
     id: 14,
     number: '14',
     symbol: '♐',
-    image: '../dist/assets/img/14.png',
+    image: '../assets/img/14.png',
     pt: {
       name: 'A TEMPERANÇA',
       keywords: 'Alquimia e Auto-Transformação',
@@ -2086,7 +2086,7 @@ export const arcana: Arcanum[] = [
     id: 15,
     number: '15',
     symbol: '♑',
-    image: '../dist/assets/img/15.png',
+    image: '../assets/img/15.png',
     pt: {
       name: 'O DIABO',
       keywords: 'Domínio e Poder',
@@ -2210,7 +2210,7 @@ export const arcana: Arcanum[] = [
     id: 16,
     number: '16',
     symbol: '♂',
-    image: '../dist/assets/img/16.png',
+    image: '../assets/img/16.png',
     pt: {
       name: 'A TORRE',
       keywords: 'Fim da Ilusão e Reestruturação',
@@ -2347,7 +2347,7 @@ export const arcana: Arcanum[] = [
     id: 17,
     number: '17',
     symbol: '✦',
-    image: '../dist/assets/img/17.png',
+    image: '../assets/img/17.png',
     pt: {
       name: 'A ESTRELA',
       keywords: 'Esperança e Orientação',
@@ -2483,7 +2483,7 @@ export const arcana: Arcanum[] = [
     id: 18,
     number: '18',
     symbol: '☽',
-    image: '../dist/assets/img/18.png',
+    image: '../assets/img/18.png',
     pt: {
       name: 'A LUA',
       keywords: 'Imaginação e Melancolia',
@@ -2619,7 +2619,7 @@ export const arcana: Arcanum[] = [
     id: 19,
     number: '19',
     symbol: '☉',
-    image: '../dist/assets/img/19.png',
+    image: '../assets/img/19.png',
     pt: {
       name: 'O SOL',
       keywords: 'Criatividade e Alegria',
@@ -2756,7 +2756,7 @@ export const arcana: Arcanum[] = [
     id: 20,
     number: '20',
     symbol: '♇',
-    image: '../dist/assets/img/20.png',
+    image: '../assets/img/20.png',
     pt: {
       name: 'O JULGAMENTO',
       keywords: 'Ressurgimento Pessoal e Tomada de Consciência',
@@ -2893,7 +2893,7 @@ export const arcana: Arcanum[] = [
     id: 21,
     number: '21',
     symbol: '⊙',
-    image: '../dist/assets/img/21.png',
+    image: '../assets/img/21.png',
     pt: {
       name: 'O MUNDO',
       keywords: 'Universalismo e Realização',
@@ -3018,7 +3018,7 @@ export const arcana: Arcanum[] = [
     id: 22,
     number: '22 / 0',
     symbol: '∞',
-    image: '../dist/assets/img/00.png',
+    image: '../assets/img/00.png',
     pt: {
       name: 'O LOUCO',
       keywords: 'Precipitação e Inconformismo',
